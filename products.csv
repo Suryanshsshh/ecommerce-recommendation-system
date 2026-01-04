@@ -1,0 +1,101 @@
+product_id,product_name,category,brand,price,stock,rating,num_reviews
+P0001,Samsung Action Figure,Toys,Samsung,11381.71,125,3.4,764
+P0002,Amazon Basics Laptop,Electronics,Amazon Basics,7383.7,47,3.4,527
+P0003,Premium Brand Football,Sports,Premium Brand,3783.73,332,4.4,439
+P0004,Adidas Hat,Clothing,Adidas,4142.44,3,4.5,173
+P0005,Puma Doll,Toys,Puma,4890.2,110,4.9,354
+P0006,Amazon Basics Laptop,Electronics,Amazon Basics,12253.73,433,3.7,280
+P0007,Premium Brand Monitor,Electronics,Premium Brand,14361.96,472,3.8,575
+P0008,Puma Magazine,Books,Puma,950.56,360,3.1,687
+P0009,Apple Dress,Clothing,Apple,4348.93,443,3.2,294
+P0010,Puma Knife Set,Home & Kitchen,Puma,3277.16,181,3.4,283
+P0011,Apple Remote Car,Toys,Apple,9527.83,87,4.1,260
+P0012,Amazon Basics Hat,Clothing,Amazon Basics,1714.77,473,4.3,580
+P0013,Samsung Sweater,Clothing,Samsung,1530.72,16,4.6,420
+P0014,Nike Fiction Novel,Books,Nike,1387.08,290,4.8,332
+P0015,Amazon Basics Hat,Clothing,Amazon Basics,4481.07,329,3.9,281
+P0016,Premium Brand Shoes,Clothing,Premium Brand,2925.4,382,4.2,929
+P0017,Puma Dumbbells,Sports,Puma,4070.49,70,4.0,103
+P0018,Sony Laptop,Electronics,Sony,52058.45,405,4.4,620
+P0019,Amazon Basics Speaker,Electronics,Amazon Basics,49691.63,239,4.1,576
+P0020,Premium Brand Laptop,Electronics,Premium Brand,61315.83,393,4.3,124
+P0021,Sony Biography,Books,Sony,789.84,488,4.4,746
+P0022,Sony Textbook,Books,Sony,859.99,54,4.7,315
+P0023,Nike Building Blocks,Toys,Nike,3139.75,390,3.3,986
+P0024,Puma Football,Sports,Puma,7840.48,57,4.9,909
+P0025,Samsung Self-Help Book,Books,Samsung,513.13,290,4.9,97
+P0026,Apple Doll,Toys,Apple,14691.78,272,4.5,141
+P0027,Premium Brand Doll,Toys,Premium Brand,3311.78,270,4.7,443
+P0028,Adidas Shoes,Clothing,Adidas,2295.47,343,4.3,458
+P0029,Apple Dumbbells,Sports,Apple,4470.68,32,3.7,612
+P0030,Nike Tennis Racket,Sports,Nike,1100.67,362,4.3,244
+P0031,Puma Smartphone,Electronics,Puma,10314.3,121,3.6,507
+P0032,Generic Jacket,Clothing,Generic,1593.49,242,4.6,204
+P0033,Amazon Basics Laptop,Electronics,Amazon Basics,31572.32,210,3.9,756
+P0034,Samsung Laptop,Electronics,Samsung,35196.6,173,4.6,121
+P0035,Nike Shoes,Clothing,Nike,2913.29,71,3.8,295
+P0036,Apple Microwave,Home & Kitchen,Apple,7203.83,441,4.7,110
+P0037,Apple Smartphone,Electronics,Apple,74477.52,434,3.5,426
+P0038,Nike Vacuum Cleaner,Home & Kitchen,Nike,13105.11,462,3.1,398
+P0039,Adidas Speaker,Electronics,Adidas,74488.86,401,3.9,443
+P0040,Premium Brand Remote Car,Toys,Premium Brand,10266.2,249,3.3,313
+P0041,Premium Brand T-Shirt,Clothing,Premium Brand,774.31,160,3.1,608
+P0042,Premium Brand Toaster,Home & Kitchen,Premium Brand,3204.06,491,4.0,881
+P0043,Apple Jeans,Clothing,Apple,3538.46,120,3.8,974
+P0044,Samsung Tennis Racket,Sports,Samsung,9671.34,214,4.3,588
+P0045,Adidas Yoga Mat,Sports,Adidas,3859.63,366,3.6,281
+P0046,Adidas Microwave,Home & Kitchen,Adidas,7401.14,475,4.5,84
+P0047,Apple Monitor,Electronics,Apple,10494.55,109,4.0,145
+P0048,Nike Fiction Novel,Books,Nike,680.39,80,3.9,566
+P0049,Premium Brand Puzzle,Toys,Premium Brand,1109.52,418,4.1,964
+P0050,Sony Action Figure,Toys,Sony,4702.52,455,3.2,576
+P0051,Adidas Dress,Clothing,Adidas,3221.73,367,3.7,713
+P0052,Premium Brand Puzzle,Toys,Premium Brand,7839.45,463,4.8,62
+P0053,Adidas Speaker,Electronics,Adidas,8306.51,170,4.5,662
+P0054,Generic Self-Help Book,Books,Generic,917.18,218,4.1,124
+P0055,Premium Brand Headphones,Electronics,Premium Brand,7702.11,189,4.2,161
+P0056,Samsung Microwave,Home & Kitchen,Samsung,5315.62,460,4.9,891
+P0057,Nike Camera,Electronics,Nike,56155.0,341,3.2,808
+P0058,Sony Dumbbells,Sports,Sony,13960.69,121,4.7,829
+P0059,Samsung Shorts,Clothing,Samsung,1307.12,473,3.7,963
+P0060,Nike Knife Set,Home & Kitchen,Nike,4735.28,403,4.4,401
+P0061,Nike Monitor,Electronics,Nike,19967.96,470,3.9,322
+P0062,Samsung Shoes,Clothing,Samsung,3470.15,204,3.7,895
+P0063,Puma Tablet,Electronics,Puma,53111.13,204,4.4,873
+P0064,Samsung Yoga Mat,Sports,Samsung,2614.78,496,3.5,604
+P0065,Apple Fiction Novel,Books,Apple,975.54,176,4.5,331
+P0066,Premium Brand Toaster,Home & Kitchen,Premium Brand,2619.04,460,4.2,270
+P0067,Samsung Speaker,Electronics,Samsung,43994.03,412,4.1,746
+P0068,Nike Remote Car,Toys,Nike,6099.1,35,4.9,952
+P0069,Puma Textbook,Books,Puma,1062.4,63,4.4,317
+P0070,Amazon Basics Yoga Mat,Sports,Amazon Basics,5566.56,356,3.6,140
+P0071,Amazon Basics Shorts,Clothing,Amazon Basics,3547.93,462,3.3,592
+P0072,Premium Brand Biography,Books,Premium Brand,1283.84,155,3.6,450
+P0073,Puma Bicycle,Sports,Puma,7509.83,226,4.4,533
+P0074,Sony Knife Set,Home & Kitchen,Sony,10223.91,145,4.0,658
+P0075,Apple Yoga Mat,Sports,Apple,12457.93,384,3.5,327
+P0076,Sony Shoes,Clothing,Sony,609.91,125,5.0,635
+P0077,Amazon Basics Monitor,Electronics,Amazon Basics,71460.27,294,3.4,723
+P0078,Amazon Basics Vacuum Cleaner,Home & Kitchen,Amazon Basics,4415.78,335,4.4,924
+P0079,Nike Speaker,Electronics,Nike,18191.5,490,4.4,485
+P0080,Apple Smart Watch,Electronics,Apple,39234.64,410,3.9,553
+P0081,Puma Bicycle,Sports,Puma,14300.55,456,3.9,844
+P0082,Amazon Basics Building Blocks,Toys,Amazon Basics,12627.97,280,3.9,172
+P0083,Generic Doll,Toys,Generic,4628.68,126,4.7,293
+P0084,Nike Dumbbells,Sports,Nike,4844.36,39,4.4,250
+P0085,Puma Cookbook,Books,Puma,1360.93,41,3.3,246
+P0086,Sony Knife Set,Home & Kitchen,Sony,10889.87,32,3.8,348
+P0087,Amazon Basics Dumbbells,Sports,Amazon Basics,1871.72,426,3.8,936
+P0088,Samsung Running Shoes,Sports,Samsung,12994.25,391,4.2,498
+P0089,Adidas Camera,Electronics,Adidas,61510.63,436,4.8,865
+P0090,Premium Brand Toaster,Home & Kitchen,Premium Brand,12198.15,459,3.4,234
+P0091,Generic Biography,Books,Generic,237.73,172,4.3,827
+P0092,Sony Knife Set,Home & Kitchen,Sony,12767.08,470,3.3,647
+P0093,Amazon Basics Football,Sports,Amazon Basics,9286.5,339,3.1,668
+P0094,Generic Microwave,Home & Kitchen,Generic,3544.21,133,3.8,226
+P0095,Puma Coffee Maker,Home & Kitchen,Puma,11657.22,194,3.6,984
+P0096,Apple Coffee Maker,Home & Kitchen,Apple,7584.3,383,4.1,984
+P0097,Apple Self-Help Book,Books,Apple,1215.6,333,3.1,41
+P0098,Samsung Shoes,Clothing,Samsung,3296.01,122,3.3,695
+P0099,Generic Smart Watch,Electronics,Generic,57459.87,392,3.7,630
+P0100,Apple Running Shoes,Sports,Apple,11889.09,83,4.9,120
